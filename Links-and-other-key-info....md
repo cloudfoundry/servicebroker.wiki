@@ -1,0 +1,21 @@
+### Project Docs:
+- [Service Broker Schema Proposal](https://docs.google.com/document/d/17f7c2xwDxvGFGGPUPFGMmCiJosF_6GxfByqq6QsR89E/edit)
+- [Making Service Broker CF-isms More Generic Proposal](https://docs.google.com/document/d/1l2nKBvq5urmVx511UxJPu4b-y5bzwFn9D8vLHj1Mzxc/edit)
+- [Binding Semantics Proposal](https://docs.google.com/document/d/1DKCIt3cY_P75oukwetMdrNQZONFWzhvk2kL-V3sTsx0/edit)
+- [Service Broker Auth Proposal](https://docs.google.com/document/d/1BOC0oyt65CbLsGqxakjPFpXnhSmQD6Sy4AyTpsRmWT8/edit)
+
+### CF Docs:
+- [Service Broker API v2.10](https://docs.cloudfoundry.org/services/api.html)
+- [Managing Service Brokers](https://docs.cloudfoundry.org/services/managing-service-brokers.html)
+- [Managing Service Instances](https://docs.cloudfoundry.org/devguide/services/managing-services.html)
+- [Cloud Controller API](https://apidocs.cloudfoundry.org/237) - scroll down to the "Service ..." section
+
+### Company Docs
+- [Google: View of SB Project Scope](https://docs.google.com/document/d/10Gl_ZAosFXeq_3kNZ-jjPji72TNbwtDrZIS3J1AZb8s/edit#heading=h.5slzwq18lmcg)
+- [Google: Gaps in SB API](https://docs.google.com/document/d/18Uwhfp46BEefBoFVJF9sgR1Chbt009KXPR568eY4GIo/edit#heading=h.w6ppdxjfqiuj)
+
+
+### Minutes
+- [July 25, 2016 F2F](https://docs.google.com/document/d/1jRwJoFARyM-kObMEZxwvsEKuG-OHJqYN5SeVchtBHaU/edit?ts=577e9808#heading=h.2hy1nlxw55u4)
+
+- 
