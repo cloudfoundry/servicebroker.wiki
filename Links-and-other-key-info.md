@@ -14,6 +14,8 @@
 - [Google: View of SB Project Scope](https://docs.google.com/document/d/10Gl_ZAosFXeq_3kNZ-jjPji72TNbwtDrZIS3J1AZb8s/edit#heading=h.5slzwq18lmcg)
 - [Google: Gaps in SB API](https://docs.google.com/document/d/18Uwhfp46BEefBoFVJF9sgR1Chbt009KXPR568eY4GIo/edit#heading=h.w6ppdxjfqiuj)
 
+### Kubernetes Specific Links
+- [Paul's SB Repo WIP Proposal](https://gist.github.com/pmorie/fc71caebecf7bb43fb87e6380217fefa)
 
 ### Minutes
 - [July 25, 2016 F2F](https://docs.google.com/document/d/1jRwJoFARyM-kObMEZxwvsEKuG-OHJqYN5SeVchtBHaU/edit?ts=577e9808#heading=h.2hy1nlxw55u4)
