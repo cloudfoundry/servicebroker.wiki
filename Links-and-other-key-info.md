@@ -18,6 +18,7 @@
 - [Paul's SB Repo WIP Proposal](https://gist.github.com/pmorie/fc71caebecf7bb43fb87e6380217fefa)
 - [live k8s agenda doc](https://docs.google.com/document/d/1jc2M-U8l0rbmudW7JdKXhIHe9ruX88xsJL9yZ8IcV9A/edit)
 - [k8s feature proposal for service-catalog](https://github.com/ncdc/kubernetes/blob/89fd052869fa0e62fe2fb92a4ccd45815c9954ff/docs/proposals/service-catalog.md#use-cases)
+
 ### Minutes
 - [July 25, 2016 F2F](https://docs.google.com/document/d/1jRwJoFARyM-kObMEZxwvsEKuG-OHJqYN5SeVchtBHaU/edit?ts=577e9808#heading=h.2hy1nlxw55u4)
 - [Sept 1, 2016 Call](https://docs.google.com/document/d/154HjcmmPW8R8_qHKSfjlv_pQO3h_KlCu11Ivxn5hE8Y/edit#)
