@@ -3,7 +3,6 @@
 - [Making Service Broker CF-isms More Generic Proposal](https://docs.google.com/document/d/1l2nKBvq5urmVx511UxJPu4b-y5bzwFn9D8vLHj1Mzxc/edit)
 - [Binding Semantics Proposal](https://docs.google.com/document/d/1DKCIt3cY_P75oukwetMdrNQZONFWzhvk2kL-V3sTsx0/edit)
 - [Service Broker Auth Proposal](https://docs.google.com/document/d/1BOC0oyt65CbLsGqxakjPFpXnhSmQD6Sy4AyTpsRmWT8/edit)
-- [Service Broker Proposal](https://github.com/kubernetes/kubernetes/pull/17543)
 
 ### CF Docs:
 - [Service Broker API v2.10](https://docs.cloudfoundry.org/services/api.html)
@@ -18,7 +17,8 @@
 ### Kubernetes Specific Links
 - [Paul's SB Repo WIP Proposal](https://gist.github.com/pmorie/fc71caebecf7bb43fb87e6380217fefa)
 - [live k8s agenda doc](https://docs.google.com/document/d/1jc2M-U8l0rbmudW7JdKXhIHe9ruX88xsJL9yZ8IcV9A/edit)
-- [k8s feature proposal for service-catalog](https://github.com/ncdc/kubernetes/blob/89fd052869fa0e62fe2fb92a4ccd45815c9954ff/docs/proposals/service-catalog.md#use-cases)
+- [k8s feature proposal for service-catalog](https://github.com/ncdc/kubernetes/blob/89fd052869fa0e62fe2fb92a4ccd45815c9954ff/docs/proposals/service-catalog.md)
+- [Service Broker Proposal](https://github.com/kubernetes/kubernetes/pull/17543)
 
 ### Minutes
 - [July 25, 2016 F2F](https://docs.google.com/document/d/1jRwJoFARyM-kObMEZxwvsEKuG-OHJqYN5SeVchtBHaU/edit?ts=577e9808#heading=h.2hy1nlxw55u4)
