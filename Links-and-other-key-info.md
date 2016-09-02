@@ -1,4 +1,5 @@
 ### Project Docs:
+- [Scope Doc](https://docs.google.com/document/d/1EUzv4B5sgThoV_foFjtVk9mrvsrSIKeuHiz65pRAsrk/edit?ts=5762ed07#heading=h.9nr8mm6wvppc)
 - [Service Broker Schema Proposal](https://docs.google.com/document/d/17f7c2xwDxvGFGGPUPFGMmCiJosF_6GxfByqq6QsR89E/edit)
 - [Making Service Broker CF-isms More Generic Proposal](https://docs.google.com/document/d/1l2nKBvq5urmVx511UxJPu4b-y5bzwFn9D8vLHj1Mzxc/edit)
 - [Binding Semantics Proposal](https://docs.google.com/document/d/1DKCIt3cY_P75oukwetMdrNQZONFWzhvk2kL-V3sTsx0/edit)
