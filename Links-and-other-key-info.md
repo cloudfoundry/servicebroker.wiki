@@ -3,6 +3,7 @@
 - [Making Service Broker CF-isms More Generic Proposal](https://docs.google.com/document/d/1l2nKBvq5urmVx511UxJPu4b-y5bzwFn9D8vLHj1Mzxc/edit)
 - [Binding Semantics Proposal](https://docs.google.com/document/d/1DKCIt3cY_P75oukwetMdrNQZONFWzhvk2kL-V3sTsx0/edit)
 - [Service Broker Auth Proposal](https://docs.google.com/document/d/1BOC0oyt65CbLsGqxakjPFpXnhSmQD6Sy4AyTpsRmWT8/edit)
+- [Service Broker Proposal](https://github.com/kubernetes/kubernetes/pull/17543)
 
 ### CF Docs:
 - [Service Broker API v2.10](https://docs.cloudfoundry.org/services/api.html)
