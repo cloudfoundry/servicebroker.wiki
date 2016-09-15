@@ -5,6 +5,7 @@
 - [Making Service Broker CF-isms More Generic Proposal](https://docs.google.com/document/d/1l2nKBvq5urmVx511UxJPu4b-y5bzwFn9D8vLHj1Mzxc/edit)
 - [Binding Semantics Proposal](https://docs.google.com/document/d/1DKCIt3cY_P75oukwetMdrNQZONFWzhvk2kL-V3sTsx0/edit)
 - [Service Broker Auth Proposal](https://docs.google.com/document/d/1BOC0oyt65CbLsGqxakjPFpXnhSmQD6Sy4AyTpsRmWT8/edit)
+- [CF Procurement API Exploration](https://docs.google.com/document/d/1YNK8EM4ger97Gz3zVEqHsXMxRdbTPrAJDOvM3ReDkj0/edit)
 
 ### CF Docs:
 - [Service Broker API v2.10](https://docs.cloudfoundry.org/services/api.html)
