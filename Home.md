@@ -1,4 +1,6 @@
-Welcome to the servicebroker wg wiki!
+The Open Service Broker API is a cross-platform working group whose goal it is to enable users of many platforms (e.g. Cloud Foundry, Kubernetes) to consume services in an on-demand, self-service manner from service providers, while making as easy as possible for the service providers to deliver services to all platforms.
+
+See Pull Requests and Issues for open items of discussion.
 
 Google Group: https://groups.google.com/a/cloudfoundry.org/forum/#!forum/cf-service-broker
 
@@ -10,6 +12,5 @@ Weekly Call: Tuesdays 9:30-10:30am PST
   Passcode: 12308536# 
 
 
-See [this](Links-and-other-key-info) for links to other key pages.
 
-See [this](TODO List) for our outstanding work.
+See [this](Links-and-other-key-info) for links to other key pages.
