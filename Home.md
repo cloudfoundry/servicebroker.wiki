@@ -1,5 +1,7 @@
 The Open Service Broker API is a cross-platform working group whose goal it is to enable users of many platforms (e.g. Cloud Foundry, Kubernetes) to consume services in an on-demand, self-service manner from service providers, while making as easy as possible for the service providers to deliver services to all platforms.
 
+This API spec will eventually replace the Cloud Foundry Broker documentation here: http://docs.cloudfoundry.org/services/
+
 See Pull Requests and Issues for open items of discussion.
 
 Google Group: https://groups.google.com/a/cloudfoundry.org/forum/#!forum/cf-service-broker
