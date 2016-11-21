@@ -4,7 +4,7 @@ Our first milestone target to extract the broker API spec from the [Cloud Foundr
  
 See Pull Requests and Issues for open items of discussion.
 
-Google Group: https://groups.google.com/a/cloudfoundry.org/forum/#!forum/cf-service-broker
+Google Group: https://groups.google.com/forum/#!forum/open-service-broker-api
 
 Slack Team: https://openservicebrokerapi.slack.com #general
 
