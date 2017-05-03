@@ -1,11 +1,24 @@
-Tuesdays, 9:30-10:30am PST
-
-Join the call: https://www.uberconference.com/cchilders
-
-Optional dial in number: 215-315-3487
-
-No PIN needed
+### Tuesdays, 9:30-10:30am PST
 
 [Agenda and minutes](https://docs.google.com/document/d/1OqY5DoJuRKnlyF1w1XrhxlW9PjymEStU3IIG0qQLXfg/edit?usp=sharing)
 
-To be added to the calendar invite, send a direct message to Shannon Coen in the Slack team above
+To be added to the calendar invite, send a direct message to Shannon Coen in [OSBAPI Slack](http://slack.openservicebrokerapi.org/)
+
+---
+
+Join from PC, Mac, Linux, iOS or Android: https://pivotal.zoom.us/j/738845880
+
+Or iPhone one-tap (US Toll):  +14086380968,738845880# or +16465588656,738845880#
+
+Or Telephone:
+    Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
+    +62 21 2188 9017 (Indonesia Toll)
+    +63 2395 3500 (Philippines Toll)
+    +66 2018 2486 (Thailand Toll)
+    +66 60 003 5790 (Thailand Toll)
+    +886 277 417 473 (Taiwan Toll)
+    +84 8 4458 2373 (Vietnam Toll)
+    +1 855 880 1246 (US Toll Free)
+    +1 877 369 0926 (US Toll Free)
+    Meeting ID: 738 845 880
+    International numbers available: https://pivotal.zoom.us/zoomconference?m=mvcNl-EQGIkLkSd-YYqznNeeHXXiEbag
