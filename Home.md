@@ -9,7 +9,7 @@ Google Group: https://groups.google.com/forum/#!forum/open-service-broker-api
 Slack Team: https://openservicebrokerapi.slack.com #general
 
 Weekly Call: 
-Tuesdays 9:30-10:30am PST | [Dial In Details](../weekly-call)
+Tuesdays 9:30-10:30am PST | [Dial In Details](../Weekly-Call)
 
 
 
