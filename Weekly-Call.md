@@ -38,6 +38,8 @@ International numbers available: https://pivotal.zoom.us/zoomconference?m=mvcNl-
 
 ### Previous Call Recordings
 
-Date: May 9, 2017 5:26 PM London
-Recording (393 MB)
+Date: May 23, 2017
+https://pivotal.zoom.us/recording/play/Guj0RWFVCZ6FDfIMkmSSarG5cdt4qaxaejbqsmFF4LNSmjVoh2jBK35gieg5XiGX
+
+Date: May 9, 2017
 https://pivotal.zoom.us/recording/play/sPrhUCJbOsxxz7TSOR0uI96wZw1q4qHH-awwgmvHXgpJ5IBadw26iQxc8d1AtiBk
