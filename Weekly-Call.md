@@ -7,35 +7,22 @@ To be added to the calendar invite, send a direct message to Shannon Coen in [OS
 ---
 
 Join from PC, Mac, Linux, iOS or Android: https://pivotal.zoom.us/j/738845880
-
 Or iPhone one-tap (US Toll):  +14086380968,738845880# or +16465588656,738845880#
-
 Or Telephone:
-
 Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
-
 +62 21 2188 9017 (Indonesia Toll)
-
 +63 2395 3500 (Philippines Toll)
-
 +66 2018 2486 (Thailand Toll)
-
 +66 60 003 5790 (Thailand Toll)
-
 +886 277 417 473 (Taiwan Toll)
-
 +84 8 4458 2373 (Vietnam Toll)
-
 +1 855 880 1246 (US Toll Free)
-
 +1 877 369 0926 (US Toll Free)
 
 Meeting ID: 738 845 880
 
 International numbers available: https://pivotal.zoom.us/zoomconference?m=mvcNl-EQGIkLkSd-YYqznNeeHXXiEbag
-
 ---
-
 ### Previous Call Recordings
 
 Date: June 6, 2017
