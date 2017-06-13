@@ -2,7 +2,7 @@
 
 [Agenda and minutes](https://docs.google.com/document/d/1OqY5DoJuRKnlyF1w1XrhxlW9PjymEStU3IIG0qQLXfg/edit?usp=sharing)
 
-To be added to the calendar invite, send a direct message to Shannon Coen in [OSBAPI Slack](http://slack.openservicebrokerapi.org/)
+To be added to the calendar invite simply join the Google Group:  https://groups.google.com/forum/#!forum/open-service-broker-api
 
 ---
 
