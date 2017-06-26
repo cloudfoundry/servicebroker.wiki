@@ -33,8 +33,13 @@ Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
 Meeting ID: 738 845 880
 
 International numbers available: https://pivotal.zoom.us/zoomconference?m=mvcNl-EQGIkLkSd-YYqznNeeHXXiEbag
+
 ---
+
 ### Previous Call Recordings
+
+Date: June 21, 2017
+https://pivotal.zoom.us/recording/play/BCRmxNN_KIns6y8hNvcg-fdmD3BY8HUrFJhBiZS62goLxAHpRul5D6tcu1RbbaSR 
 
 Date: June 13, 2017 
 https://pivotal.zoom.us/recording/play/eZ2jH0JjPfwR9PhduASa8J1UOWEjQ9AMVRvY2hovMFPcCsn_qusVGvtkj0OWfsIL
