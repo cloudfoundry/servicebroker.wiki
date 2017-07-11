@@ -1,10 +1,4 @@
 ### Project Docs:
-- [Service Broker API Use Cases](https://docs.google.com/document/d/1csfcu7Onj9f3S9oHxYDosvpV-gMALRwAchboDUgx3vY/edit)
-- [Scope Doc](https://docs.google.com/document/d/1EUzv4B5sgThoV_foFjtVk9mrvsrSIKeuHiz65pRAsrk/edit?ts=5762ed07#heading=h.9nr8mm6wvppc)
-- [Proposal - Service Broker Client Can Discover Supported Parameters](https://docs.google.com/document/d/17f7c2xwDxvGFGGPUPFGMmCiJosF_6GxfByqq6QsR89E/edit)
-- [Proposal - Making Service Broker CF-isms More Generic](https://docs.google.com/document/d/1l2nKBvq5urmVx511UxJPu4b-y5bzwFn9D8vLHj1Mzxc/edit)
-- [Proposal - Binding Semantics](https://docs.google.com/document/d/1DKCIt3cY_P75oukwetMdrNQZONFWzhvk2kL-V3sTsx0/edit)
-- [Proposal - Service Broker Auth](https://docs.google.com/document/d/1BOC0oyt65CbLsGqxakjPFpXnhSmQD6Sy4AyTpsRmWT8/edit) (empty placeholder)
 - [CF Procurement API Exploration](https://docs.google.com/document/d/1YNK8EM4ger97Gz3zVEqHsXMxRdbTPrAJDOvM3ReDkj0/edit)
 
 ### Cloud Foundry Links:
