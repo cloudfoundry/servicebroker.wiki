@@ -7,7 +7,7 @@
 - [Proposal - Service Broker Auth](https://docs.google.com/document/d/1BOC0oyt65CbLsGqxakjPFpXnhSmQD6Sy4AyTpsRmWT8/edit) (empty placeholder)
 - [CF Procurement API Exploration](https://docs.google.com/document/d/1YNK8EM4ger97Gz3zVEqHsXMxRdbTPrAJDOvM3ReDkj0/edit)
 
-### CF Links:
+### Cloud Foundry Links:
 - [Service Broker Author Documentation](https://docs.cloudfoundry.org/services/)
 - [App Developer Documentation](https://docs.cloudfoundry.org/devguide/services/managing-services.html)
 - [Cloud Controller API](https://apidocs.cloudfoundry.org) - scroll down to the "Service ..." section
