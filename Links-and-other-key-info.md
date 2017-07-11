@@ -1,6 +1,3 @@
-### Project Docs:
-- [CF Procurement API Exploration](https://docs.google.com/document/d/1YNK8EM4ger97Gz3zVEqHsXMxRdbTPrAJDOvM3ReDkj0/edit)
-
 ### Cloud Foundry Links:
 - [Service Broker Author Documentation](https://docs.cloudfoundry.org/services/)
 - [App Developer Documentation](https://docs.cloudfoundry.org/devguide/services/managing-services.html)
