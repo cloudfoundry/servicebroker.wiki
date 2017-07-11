@@ -7,18 +7,16 @@
 - [Proposal - Service Broker Auth](https://docs.google.com/document/d/1BOC0oyt65CbLsGqxakjPFpXnhSmQD6Sy4AyTpsRmWT8/edit) (empty placeholder)
 - [CF Procurement API Exploration](https://docs.google.com/document/d/1YNK8EM4ger97Gz3zVEqHsXMxRdbTPrAJDOvM3ReDkj0/edit)
 
-### CF Docs:
+### CF Links:
 - [Service Broker Author Documentation](https://docs.cloudfoundry.org/services/)
 - [App Developer Documentation](https://docs.cloudfoundry.org/devguide/services/managing-services.html)
 - [Cloud Controller API](https://apidocs.cloudfoundry.org) - scroll down to the "Service ..." section
 
+### Kubernetes Links
+- [service-catalog project](https://github.com/kubernetes-incubator/service-catalog)
+- [live k8s agenda doc](https://docs.google.com/document/d/10VsJjstYfnqeQKCgXGgI43kQWnWFSx8JTH7wFh8CmPA/edit)
+
 ### Company Docs
 - [Google: View of SB Project Scope](https://docs.google.com/document/d/10Gl_ZAosFXeq_3kNZ-jjPji72TNbwtDrZIS3J1AZb8s/edit#heading=h.5slzwq18lmcg)
 - [Google: Gaps in SB API](https://docs.google.com/document/d/18Uwhfp46BEefBoFVJF9sgR1Chbt009KXPR568eY4GIo/edit#heading=h.w6ppdxjfqiuj)
-
-### Kubernetes Specific Links
-- [Paul's SB Repo WIP Proposal](https://gist.github.com/pmorie/fc71caebecf7bb43fb87e6380217fefa)
-- [live k8s agenda doc](https://docs.google.com/document/d/1jc2M-U8l0rbmudW7JdKXhIHe9ruX88xsJL9yZ8IcV9A/edit)
-- [k8s feature proposal for service-catalog](https://github.com/ncdc/kubernetes/blob/89fd052869fa0e62fe2fb92a4ccd45815c9954ff/docs/proposals/service-catalog.md)
-- [Service Broker Proposal](https://github.com/kubernetes/kubernetes/pull/17543)
 
