@@ -38,6 +38,9 @@ International numbers available: https://pivotal.zoom.us/zoomconference?m=mvcNl-
 
 ### Previous Call Recordings
 
+Date: 23rd Jan 2018 (video)
+https://pivotal.zoom.us/recording/play/VE7g7EzwosSndd7_DlRopUav5tloJlELrRmxTKE6v1YO26qncAQxohUYYwFABRH4 
+
 Date: 16th Jan 2018 (video)
 https://pivotal.zoom.us/recording/play/jslg6MelnwsRbe2BTSx4PGXqr7lZXA-TFX6GkK4OHx0tsD2Rx1CLM5uzOeRkquLW 
 
