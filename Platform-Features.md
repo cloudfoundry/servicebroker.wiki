@@ -5,7 +5,8 @@ that are available across the various Platforms.
 
 Platform authors are expected to keep this page up to date as changes are made to their
 implementations. However, for the latest information about a Platform please see the
-official documentation web pages for each.
+official documentation web pages for each. To request an update, send an email to the
+[OSB API mailing list](https://groups.google.com/forum/#!forum/open-service-broker-api).
 
 ### Known Platforms (in alphabetical order):
 
