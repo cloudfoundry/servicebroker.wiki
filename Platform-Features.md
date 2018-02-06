@@ -26,5 +26,5 @@ Service Type | CloudFoundry | Kubernetes
 Mechanism | CloudFoundry | Kubernetes
 :-------- | :----------: | :---------:
 **Basic Auth** | yes | yes
-
+**Opaque Tokens** | no | yes
 
