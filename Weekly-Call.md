@@ -38,6 +38,12 @@ International numbers available: https://pivotal.zoom.us/zoomconference?m=mvcNl-
 
 ### Previous Call Recordings
 
+Date: 6th Feb (video)
+https://pivotal.zoom.us/recording/play/e0wb3JGuzvJf7eebDIY7WKEy61rS9oYLrXBnztQ7oKjfGz8YpDpKufDAnWrBhF93 
+
+Date: 30th Jan (video)
+https://pivotal.zoom.us/recording/play/Lc5fRZPbPi5qJ6-tFNysJNm7t8aJn9MZGL9MqTj5LBOwaSjeDzQeFFXSFJXULzrY 
+
 Date: 23rd Jan 2018 (video)
 https://pivotal.zoom.us/recording/play/VE7g7EzwosSndd7_DlRopUav5tloJlELrRmxTKE6v1YO26qncAQxohUYYwFABRH4 
 
