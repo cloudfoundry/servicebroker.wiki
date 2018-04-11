@@ -6,33 +6,15 @@ To be added to the calendar invite simply join the Google Group:  https://groups
 
 ---
 
-Join from PC, Mac, Linux, iOS or Android: https://pivotal.zoom.us/j/738845880
+Join from PC, Mac, Linux, iOS or Android: https://pivotal.zoom.us/j/169845478
 
-Or iPhone one-tap (US Toll):  +14086380968,738845880# or +16465588656,738845880#
-
+Or iPhone one-tap :
+    US: +16699006833,,169845478#  or +14086380968,,169845478# 
 Or Telephone:
-
-Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
-
-+62 21 2188 9017 (Indonesia Toll)
-
-+63 2395 3500 (Philippines Toll)
-
-+66 2018 2486 (Thailand Toll)
-
-+66 60 003 5790 (Thailand Toll)
-
-+886 277 417 473 (Taiwan Toll)
-
-+84 8 4458 2373 (Vietnam Toll)
-
-+1 855 880 1246 (US Toll Free)
-
-+1 877 369 0926 (US Toll Free)
-
-Meeting ID: 738 845 880
-
-International numbers available: https://pivotal.zoom.us/zoomconference?m=mvcNl-EQGIkLkSd-YYqznNeeHXXiEbag
+    Dial(for higher quality, dial a number based on your current location): 
+        US: +1 669 900 6833  or +1 408 638 0968  or +1 646 876 9923  or +1 877 369 0926 (Toll Free) or +1 877 853 5247  (Toll Free)
+    Meeting ID: 169 845 478
+    International numbers available: https://zoom.us/u/d1ibRCdr
 
 ---
 
