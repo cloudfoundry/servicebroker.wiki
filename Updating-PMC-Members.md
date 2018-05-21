@@ -2,3 +2,4 @@ Remember to perform the following changes when adding or removing a member of th
 1. Update the [osbapi-pmc](https://github.com/orgs/openservicebrokerapi/teams/osbapi-pmc/members) team
 1. Update the list of contributors in [.pullapprove.yml](https://github.com/openservicebrokerapi/servicebroker/blob/master/.pullapprove.yml)
 1. Update the PMC list on the [openservicebroker.org](https://www.openservicebrokerapi.org/) website
+1. Update the [open-service-broker-api-pmc-members](https://groups.google.com/forum/#!managemembers/open-service-broker-api-pmc-members/members/active) Google group
