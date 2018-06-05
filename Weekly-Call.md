@@ -1,7 +1,7 @@
 ### Every Tuesday at:
-* **09:30-10:30 PST**
-* **12:30-13:30 EST**
-* **17:30-18:30 GMT**
+* **08:30-09:30 PST**
+* **11:30-12:30 EST**
+* **16:30-17:30 GMT**
 
 Check out the [agenda and minutes](https://docs.google.com/document/d/1OqY5DoJuRKnlyF1w1XrhxlW9PjymEStU3IIG0qQLXfg/edit?usp=sharing) for all calls.
 
