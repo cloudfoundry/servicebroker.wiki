@@ -15,14 +15,15 @@ fi
 
 DATE="$1"
 URL="$2"
+FILENAME="Weekly-Call.md"
 
 sed -i '' '/Previous Call Recordings/ a\
 \
 ###### '"$DATE"'\
 '"$URL"'\
-' Weekly-Call.md
+' $FILENAME
 
-git add WeeklyCall.md
+git add $FILENAME
 git commit -m "add recording from $DATE"
 git show
 
