@@ -26,9 +26,6 @@ Or Telephone:
 ###### 19th September 2018
 https://pivotal.zoom.us/recording/share/Bu3xdl9icjOTC20D7eso1UuDiMqyw6zGgmKr-jBzQ4GwIumekTziMw
 
-###### aaa
-bbb
-
 ###### 12th September 2018
 https://pivotal.zoom.us/recording/share/fYx0KEuWNk4NFDVCYs5dQ9Ei_vKpNn_U5YC6mb6EsimwIumekTziMw
 
