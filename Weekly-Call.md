@@ -23,6 +23,9 @@ Or Telephone:
 
 ### Previous Call Recordings
 
+###### 27th November 2018
+https://pivotal.zoom.us/recording/share/todoKOlsOY0JI5gh_e06ywXGh7h2dgbDovAwVWYSrN6wIumekTziMw
+
 ###### 20th November 2018
 https://pivotal.zoom.us/recording/share/LZMepqxu_mYGKrnsLHuU5TU2GMhVfh5QHD9lL_kInlywIumekTziMw
 
