@@ -2,4 +2,5 @@
 * Remove `plan_id` from requests to create a service binding (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/366))
 * Deleting a service instance should delete all service bindings (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/312))
 * Restrict the valid chars for properties that can appear in URLs (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/303))
-* Remove the `requires` field and use something like JSON schema for describing a binding object (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/313)) 
+* Remove the `requires` field and use something like JSON schema for describing a binding object (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/313))
+* If all service brokers were stateful, the spec could be cleaner. We should discuss this when thinking about v3. (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/225))
