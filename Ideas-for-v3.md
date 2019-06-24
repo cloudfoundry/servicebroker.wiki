@@ -1,3 +1,4 @@
 * Remove synchronous operations to make the API easier to implement (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/377))
 * Remove `plan_id` from requests to create a service binding (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/366))
 * Deleting a service instance should delete all service bindings (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/312))
+* Restrict the valid chars for properties that can appear in URLs (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/303))
