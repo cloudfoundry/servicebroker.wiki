@@ -4,3 +4,4 @@
 * Restrict the valid chars for properties that can appear in URLs (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/303))
 * Remove the `requires` field and use something like JSON schema for describing a binding object (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/313))
 * If all service brokers were stateful, the spec could be cleaner. We should discuss this when thinking about v3. (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/225))
+* Remove required fields which have been deprecated (e.g. the `organization_guid` field in the [Provision](https://github.com/openservicebrokerapi/servicebroker/blob/master/spec.md#provisioning) request) (see [original idea](https://github.com/openservicebrokerapi/servicebroker/issues/687))
