@@ -23,6 +23,12 @@ Or Telephone:
 
 ### Previous Call Recordings
 
+###### 29th October 2019
+https://pivotal.zoom.us/recording/share/F1cXcR1z_hbyyUwY1e4Vfih-dO_maIpQuC5UEK6pXyuwIumekTziMw
+
+###### 15th October 2019
+https://pivotal.zoom.us/recording/share/3Ns-yF8Ins_xUHUNr2kkMnD83PCYR04ojBwWt6qvBCawIumekTziMw
+
 ###### 1st October 2019
 https://pivotal.zoom.us/recording/share/IstXFa7386kCMAmpamHiqUSY0CbxfbJoGu9lfZJgDUGwIumekTziMw
 
