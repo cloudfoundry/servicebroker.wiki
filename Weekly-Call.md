@@ -23,6 +23,9 @@ Or Telephone:
 
 ### Previous Call Recordings
 
+###### 12th May 2020
+https://pivotal.zoom.us/rec/share/1910Ee7O_SBOQtLgx1DaWK1wO9-_aaa80yQb-6AIyUfScLWhi_wTXQZuxO3H83pw Password: 2W.731?3
+
 ###### 28th April 2020
 https://pivotal.zoom.us/rec/share/6890BZXM7UZOe5Xgs2DjfqgZEp6_T6a80SNKqftbykgzdiXLyqNFQhWLd_rhBFF8 Password: 8I!jSe.$
 
