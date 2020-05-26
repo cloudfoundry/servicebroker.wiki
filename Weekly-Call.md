@@ -23,6 +23,9 @@ Or Telephone:
 
 ### Previous Call Recordings
 
+###### 26th May 2020
+https://VMware.zoom.us/rec/share/4ZVoPeH75zxObK_c9EzGca8HHprkeaa8hige-_oJn0x8oCYbBHHu3ddYVB83PEhN Password: 3B#694+@ 
+
 ###### 12th May 2020
 https://pivotal.zoom.us/rec/share/1910Ee7O_SBOQtLgx1DaWK1wO9-_aaa80yQb-6AIyUfScLWhi_wTXQZuxO3H83pw Password: 2W.731?3
 
