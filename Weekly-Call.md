@@ -9,15 +9,18 @@ To be added to the calendar invite simply join the Google Group:  https://groups
 
 ---
 
-Join from PC, Mac, Linux, iOS or Android: https://pivotal.zoom.us/j/169845478
+Join Zoom Meeting https://VMware.zoom.us/j/97924953295?pwd=ekNiUkpiVlFxRi9FUXQ0VVJDbyt3UT09
+
+Meeting ID: 979 2495 3295
+
+Password: 825817
+
 
 Or iPhone one-tap :
-    US: +16699006833,,169845478#  or +14086380968,,169845478#
-Or Telephone:
-    Dial(for higher quality, dial a number based on your current location):
-        US: +1 669 900 6833  or +1 408 638 0968  or +1 646 876 9923  or +1 877 369 0926 (Toll Free) or +1 877 853 5247  (Toll Free)
-    Meeting ID: 169 845 478
-    International numbers available: https://zoom.us/u/d1ibRCdr
+US: +16699006833,,97924953295#,,#,,,825817#
+ or
++12532158782,,97924953295#,,#,,,825817# 
+
 
 ---
 
