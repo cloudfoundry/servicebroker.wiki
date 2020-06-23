@@ -26,6 +26,9 @@ US: +16699006833,,97924953295#,,#,,,825817#
 
 ### Previous Call Recordings
 
+###### 9th June 2020
+https://VMware.zoom.us/rec/share/7_02DO7c0WdOZIHu7U2AVpZ8OpjXX6a80CdKq6ANmajF82PoLiHS3OgJqzJYobQ?startTime=1591716569000
+
 ###### 26th May 2020
 https://VMware.zoom.us/rec/share/4ZVoPeH75zxObK_c9EzGca8HHprkeaa8hige-_oJn0x8oCYbBHHu3ddYVB83PEhN Password: 3B#694+@ 
 
