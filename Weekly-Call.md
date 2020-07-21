@@ -1,4 +1,4 @@
-### Every Tuesday at:
+### Every other Tuesday at:
 * **08:30-09:30 PST**
 * **11:30-12:30 EST**
 * **16:30-17:30 GMT**
