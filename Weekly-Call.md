@@ -26,6 +26,9 @@ US: +16699006833,,97924953295#,,#,,,825817#
 
 ### Previous Call Recordings
 
+###### 7th July 2020
+https://vmware.zoom.us/rec/share/uug2He_R1V1OSc-S40zHUZB6XbjrT6a82ydLqPIFyEkhHRoqsGJ2qjNi-b100m6r
+
 ###### 24th June 2020
 https://VMware.zoom.us/rec/share/_YtaJZXC535IY4GO6W70a4cfDJjbX6a8hnJI_6JZmRzv6SQtt9Pj7tWIfo_YyHSJ?startTime=1592926071000
 
